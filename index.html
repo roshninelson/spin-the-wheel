@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin The Wheel</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="left-panel">
+
+    <h1>🎡 Spin The Wheel</h1>
+    <p>Add options and spin to decide!</p>
+
+    <div class="input-box">
+      <input type="text" id="optionInput" placeholder="Enter option">
+      <button onclick="addOption()">+ Add</button>
+    </div>
+
+    <div class="options-box">
+      <h2>Your Options</h2>
+      <ul id="optionList"></ul>
+    </div>
+
+    <button class="clear-btn" onclick="clearOptions()">
+      Clear All
+    </button>
+
+  </div>
+
+  <div class="right-panel">
+
+    <div class="pointer"></div>
+
+    <div class="wheel-container">
+      <canvas id="wheel" width="500" height="500"></canvas>
+
+      <button class="spin-btn" onclick="spinWheel()">
+        SPIN
+      </button>
+    </div>
+
+    <h2 id="result">Result: ???</h2>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
